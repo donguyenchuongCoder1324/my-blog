@@ -1,0 +1,39 @@
+body { 
+    background: #0d1117; 
+    color: #e6edf3; 
+    font-family: 'Consolas', monospace; 
+}
+a { color: #58a6ff; }
+a:hover { color: #79c0ff; text-decoration: underline; }
+.header-bg { 
+    background: url('https://static.vecteezy.com/system/resources/previews/042/406/593/non_2x/blue-glowing-neon-arrows-abstract-tech-background-vector.jpg') center/cover no-repeat; 
+    height: 400px; 
+    color: white; 
+    text-shadow: 0 0 15px #000; /* bóng đen để chữ header nổi */
+}
+.navbar { background: #161b22 !important; }
+.card { 
+    background: rgba(22, 27, 34, 0.8); /* trong suốt nhẹ để nền header lọt qua */
+    border: 1px solid #30363d; 
+    box-shadow: 0 0 20px rgba(88,166,255,0.4); 
+    color: #e6edf3; 
+}
+.card:hover { 
+    transform: scale(1.05); 
+    box-shadow: 0 0 30px rgba(88,166,255,0.7); 
+    background: rgba(22, 27, 34, 0.95); /* tối hơn khi hover */
+}
+.card.h3.a { color: #58a6ff; font-size: 1.4rem; font-weight: bold; } /* tiêu đề lớn, xanh neon */
+.card small { 
+    color: #8b949e !important; /* xám nhạt chuẩn VSCode */
+    font-size: 0.9rem; 
+}
+.card p { color: #c9d1d9; font-size: 1rem; } /* tóm tắt sáng rõ */
+h1, h2, h3 { color: #58a6ff; }
+.btn-primary { background: #238636; border: none; }
+.post-img { height: 200px; object-fit: cover; border-radius: 8px 8px 0 0; }
+.avatar { 
+    width: 250px; height: 250px; object-fit: cover;
+    border-radius: 50%; border: 5px solid #58a6ff; 
+    box-shadow: 0 0 25px rgba(88,166,255,0.6); 
+}
